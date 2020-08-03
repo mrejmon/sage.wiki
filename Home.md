@@ -4,9 +4,9 @@
 
 The problem of checking whether a word morphism is injective is equal to the problem of checking whether a code is uniquely decodable.
 
-[[img/unique_decodability_open_problem.png]]
+From Combinatorial Algorithms on Words (1984):
 
-Links:
+[[img/unique_decodability_open_problem.png]]
 
 introduction [[wikipedia](https://en.wikipedia.org/wiki/Sardinas%E2%80%93Patterson_algorithm)]
 
