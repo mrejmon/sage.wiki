@@ -4,9 +4,17 @@
 
 The problem of checking whether a word morphism is injective is equal to the problem of checking whether a code is uniquely decodable.
 
+[[img/unique_decodability_open_problem.png]]
+
 Links:
 
-TODO
+introduction [[wikipedia](https://en.wikipedia.org/wiki/Sardinas%E2%80%93Patterson_algorithm)]
+
+nL algorithm [[Rodeh 1982 (pdf article)](pdf/rodeh1982.pdf)]
+
+another nL algorithm [[Apostolico 1984 (pdf article)](pdf/apostolico1984.pdf)]
+
+another nL algorithm + log(n)L algorithm for a special case [[Hoffman 1984 (pdf article)](pdf/hoffman1984.pdf)] 
 
 ### is unboundedly repetitive & is pushy
 
