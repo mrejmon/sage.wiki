@@ -29,3 +29,7 @@ Rational exponent is simply equal to the length of the word divided by the minim
 Minimal period can be computed with the length of the word minus the longest border of the word, which can be computed with the classical algorithm (failure function of the Knuth-Morris-Pratt string matching algorithm) in linear time and space [[random website](https://cp-algorithms.com/string/prefix-function.html#toc-tgt-5)].
 
 Linear time constant space algorithm for finding the minimal period [[Crochemere 1994 (pdf textbook)](http://www-igm.univ-mlv.fr/~mac/REC/text-algorithms.pdf#page=345)][[context on stack overflow](https://stackoverflow.com/a/53398311)].
+
+## new languages
+
+Adding new languages seems to depend upon an old unfinished ticket [[link1](https://trac.sagemath.org/ticket/12224)][[link2](https://wiki.sagemath.org/LanguagesAndTilings)].
