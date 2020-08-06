@@ -30,6 +30,6 @@ Minimal period can be computed with the length of the word minus the longest bor
 
 Linear time constant space algorithm for finding the minimal period [[Crochemere 1994 (pdf textbook)](http://www-igm.univ-mlv.fr/~mac/REC/text-algorithms.pdf#page=345)][[context on stack overflow](https://stackoverflow.com/a/53398311)].
 
-## new languages
+## languages
 
-Adding new languages seems to depend upon an old unfinished ticket [[link1](https://trac.sagemath.org/ticket/12224)][[link2](https://wiki.sagemath.org/LanguagesAndTilings)].
+Adding languages seems to depend upon an old unfinished ticket [[link1](https://trac.sagemath.org/ticket/12224)][[link2](https://wiki.sagemath.org/LanguagesAndTilings)].
