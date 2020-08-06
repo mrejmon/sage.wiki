@@ -18,7 +18,7 @@ another nL algorithm + log(n)L algorithm for a special case [[Hoffman 1984 (pdf 
 
 ### is unboundedly repetitive & is pushy
 
-[Starosta 2015 (pdf article)](https://www.sciencedirect.com/science/article/pii/S1570866715000490)
+[Starosta 2015 (article)](https://www.sciencedirect.com/science/article/pii/S1570866715000490)
 
 ## finite word
 
