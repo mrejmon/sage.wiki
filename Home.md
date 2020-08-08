@@ -14,7 +14,9 @@ nL algorithm [[Rodeh 1982 (pdf article)](pdf/rodeh1982.pdf)]
 
 another nL algorithm [[Apostolico 1984 (pdf article)](pdf/apostolico1984.pdf)]
 
-another nL algorithm + log(n)L algorithm for a special case [[Hoffman 1984 (pdf article)](pdf/hoffman1984.pdf)] 
+another nL algorithm + log(n)L algorithm for a special case [[Hoffman 1984 (pdf article)](pdf/hoffman1984.pdf)]
+
+This 1995 [[article](https://ieeexplore.ieee.org/document/370097)] lists the algorithms above as the asymptotically best ones known, probably still true in 2020. This [[article](https://www.researchgate.net/publication/267113950_A_novel_test_for_unique_decipherability_of_codes)] from 2011 looks slightly promising, but only the abstract is available.
 
 ### is unboundedly repetitive & is pushy
 
