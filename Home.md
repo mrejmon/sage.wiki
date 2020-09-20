@@ -5,7 +5,6 @@ The problem of checking whether a word morphism is injective is equal to the pro
 From Combinatorial Algorithms on Words (1984):
 
 ![](img/unique_decodability_open_problem.png)
-[[img/unique_decodability_open_problem.png]]
 
 Links:
 
@@ -73,7 +72,6 @@ Introduced in [Ehrenfeucht & Rozenberg 1978](pdf/ehrenfeucht1978.pdf).
 Any non-injective morphism has a *simplification* that is injective. Injective morphisms are called *elementary* and cannot be simplified.
 
 ![](/img/morphism_injective_simplification.png)
-[[/img/morphism_injective_simplification.png]]
 
 The authors have have used the concept of simplification while finding all the infinite repetitions in a morphism. Injectivity makes such a task easier and they are "allowed" to study simplifications instead since they have proven that for any infinite repetition in the non-injective morphism there is a corresponding infinite repetition in its simplification.
 
@@ -96,12 +94,10 @@ A D0L system G is *pushy* if S(L(G)) contains an infinite amount of words made u
 Authors reintroduce the *edge condition* by [Euhrenfeucht & Rozenberg 1983](pdf/euhrenfeucht1983.pdf), which says that a D0L system is pushy iff there exist: 
 
 ![](img/edge_condition.png)
-[[img/edge_condition.png]]
 
 Then they expand upon it with a notion of a graph of unbounded letters:
 
 ![](img/graph_of_unbounded_letters.png)
-[[img/graph_of_unbounded_letters.png]]
 
 Only unbounded letters are used for vertices since I guess bounded ones cannot satisfy the edge condition, otherwise they wouldn't be bounded?
 
