@@ -71,7 +71,7 @@ Introduced in [Ehrenfeucht & Rozenberg 1978](pdf/ehrenfeucht1978.pdf).
 
 Any non-injective morphism has a *simplification* that is injective. Injective morphisms are called *elementary* and cannot be simplified.
 
-![](/img/morphism_injective_simplification.png)
+![](img/morphism_injective_simplification.png)
 
 The authors have have used the concept of simplification while finding all the infinite repetitions in a morphism. Injectivity makes such a task easier and they are "allowed" to study simplifications instead since they have proven that for any infinite repetition in the non-injective morphism there is a corresponding infinite repetition in its simplification.
 
