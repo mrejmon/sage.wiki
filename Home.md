@@ -123,22 +123,24 @@ Sagemath: TODO
 
 ## circular & unboundedly repetitive [Klouda & Starosta 2013](https://www.researchgate.net/publication/259528633_Characterization_of_circular_D0L_systems)
 
-Definition from [this](https://www.researchgate.net/publication/280243192_Synchronizing_delay_for_binary_uniform_morphisms) article (more succint):
+Definition is actually from this article [this](https://www.researchgate.net/publication/280243192_Synchronizing_delay_for_binary_uniform_morphisms) article (more succinct):
 (the P in PD0L means propagating, which means non-erasing)
 
 ![](img/circularity.png)
 
 Injective on S(L(G) means "injective on language" from above, and is also to referred to as the D0L system being injective. If the D0L system is not injective, but the definition holds, then it is *weakly circular*.
 
-Circularity says, that a long enough factor of S(L(G)) has a single preimage except for a constant preffix and suffix, something like a relaxed injectivity. The name apparently comes from circular codes. It is also for some reason something like the opposite of repetitivness.
+Circularity says, that a long enough factor of S(L(G)) has a single pre-image except for a constant prefix and suffix, something like a relaxed injectivity. The name apparently comes from circular codes. It is also for some reason something like the opposite of repetitiveness.
 
 PD0L system is not weakly circular => it is repetitive (probably other way around too?).
+
 D0L system is repetitive => it is pushy OR unboundedly repetitive.
+
 Injective PD0L system is circular <=> it is not unboundedly repetitive.
 
 D0L system is unboundedly repetitive if it contains an infinite repetition with a unbounded letter.
 
-The algorithm from the previous paper for finding infinite repetitions should also be able to be used for finding unbounded repetitivness / circularity (what about the injectivity requirement though?). Proposition 10 from the article also seems like an interesting way to approach the problem.
+It should be possible to use the algorithm (for finding infinite repetitions) from the previous paper for finding unbounded repetitiveness / circularity (what about the injectivity requirement though?). Proposition 10 from the article also seems like an interesting way to approach the problem.
 
 ![](img/prop10.png)
 
