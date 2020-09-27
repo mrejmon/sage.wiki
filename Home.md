@@ -123,7 +123,7 @@ Sagemath: TODO
 
 ## circular & unboundedly repetitive [Klouda & Starosta 2013](https://www.researchgate.net/publication/259528633_Characterization_of_circular_D0L_systems)
 
-Definition is actually from this article [this](https://www.researchgate.net/publication/280243192_Synchronizing_delay_for_binary_uniform_morphisms) article (more succinct):
+Definition is actually from [this article](https://www.researchgate.net/publication/280243192_Synchronizing_delay_for_binary_uniform_morphisms) (more succinct):
 (the P in PD0L means propagating, which means non-erasing)
 
 ![](img/circularity.png)
