@@ -30,7 +30,8 @@ Minimal period can be computed with the length of the word minus the longest bor
 
 Linear time constant space algorithm for finding the minimal period [[Crochemere 1994 (pdf textbook)](http://www-igm.univ-mlv.fr/~mac/REC/text-algorithms.pdf#page=345)][[context on stack overflow](https://stackoverflow.com/a/53398311)].
 
-Sagemath: TODO
+Sagemath: [border](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3387) - classical algorithm,
+[minimal period](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3429) - uses border, [rational exponent](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3630) - uses border, [integer exponent](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3630) - TODO 
 
 ## languages
 
@@ -58,7 +59,7 @@ There is no class in Sagemath representing D0L systems (possibly Word Morphism w
 
 Interesting aspect of the D0L systems are the *growth functions* (Chapter 7 of above), which are functions, that return the size of the n-th word created by applying the morphism n-times to the axiom. Therefore only the length of the words is important and the content is totally disregarded. It turns out that the growth functions are always bounded from above by *tu^n*, where *t* is length of the axiom and *u* is the length of the longest right-hand side, that is, they are at most exponential. Furthermore, if they are not bounded by a constant, they are at least logarithmic.
 
-Sagemath: TODO
+Sagemath: Not implemented.
 
 ## infinite repetitions - [Klouda & Starosta 2015](https://www.sciencedirect.com/science/article/pii/S1570866715000490)
 
@@ -119,7 +120,7 @@ An infinite word can be *eventually periodic* (xy^w), *purely periodic* (y^w) or
 
 The authors prove that there is a correspondence between (purely periodic) (periodic points) and infinite repetitions with at least one unbounded letter.
 
-Sagemath: TODO
+Sagemath: [fixed point](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1800), [fixed points](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1894), [periodic point](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1938), [periodic points](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1974) - algorithms TODO.
 
 ## circular & unboundedly repetitive [Klouda & Starosta 2013](https://www.researchgate.net/publication/259528633_Characterization_of_circular_D0L_systems)
 
@@ -144,4 +145,4 @@ It should be possible to use the algorithm (for finding infinite repetitions) fr
 
 ![](img/prop10.png)
 
-Sagemath: TODO
+Sagemath: Not implemented.
