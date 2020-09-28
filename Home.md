@@ -61,7 +61,7 @@ Interesting aspect of the D0L systems are the *growth functions* (Chapter 7 of a
 
 Sagemath: Not implemented.
 
-## infinite repetitions - [Klouda & Starosta 2015](https://www.sciencedirect.com/science/article/pii/S1570866715000490)
+## infinite repetitions - [Klouda & Starosta 2015](pdf/KloudaStarosta2015.pdf)
 
 The authors prove that there is only a finite amount of infinite repetitions in a given D0L system and give an algorithm for finding them. If G is an D0L system, then *infinite repetition* is a word, for which all its powers can be found in S(L(G)). Two infinite repetitions that are the same word but "rotated" (conjugate) are considered equivalent. The algorithm is not implemented in Sagemath, and I don't think neither is anything concerning infinite repetitions.
 
@@ -122,9 +122,9 @@ The authors prove that there is a correspondence between (purely periodic) (peri
 
 Sagemath: [fixed point](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1800), [fixed points](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1894), [periodic point](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1938), [periodic points](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/morphism.py#L1974) - algorithms TODO.
 
-## circular & unboundedly repetitive [Klouda & Starosta 2013](https://www.researchgate.net/publication/259528633_Characterization_of_circular_D0L_systems)
+## circular & unboundedly repetitive [Klouda & Starosta 2013](pdf/KloudaStarosta2013.pdf)
 
-Definition is actually from [this article](https://www.researchgate.net/publication/280243192_Synchronizing_delay_for_binary_uniform_morphisms) (more succinct):
+Definition is actually from [this article](pdf/KloudaMedkova2015.pdf) (more succinct):
 (the P in PD0L means propagating, which means non-erasing)
 
 ![](img/circularity.png)
