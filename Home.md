@@ -28,10 +28,41 @@ Rational exponent is simply equal to the length of the word divided by the minim
 
 Minimal period can be computed with the length of the word minus the longest border of the word, which can be computed with the classical algorithm (failure function of the Knuth-Morris-Pratt string matching algorithm) in linear time and space [[random website](https://cp-algorithms.com/string/prefix-function.html#toc-tgt-5)].
 
-Linear time constant space algorithm for finding the minimal period [[Crochemere 1994 (pdf textbook)](http://www-igm.univ-mlv.fr/~mac/REC/text-algorithms.pdf#page=345)][[context on stack overflow](https://stackoverflow.com/a/53398311)].
+Theoretically could be improved with a linear time constant space algorithm, like this one [[Crochemere 1994 (pdf textbook)](http://www-igm.univ-mlv.fr/~mac/REC/text-algorithms.pdf#page=345)][[context on stack overflow](https://stackoverflow.com/a/53398311)] (finds the minimal period), but might be slower in practice?
 
-Sagemath: [border](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3338) - classical algorithm,
-[minimal period](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3380) - uses border, [rational exponent](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3412) - uses border, [integer exponent](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3581) - TODO 
+Sagemath:
+
+[length_border](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3338): Uses the classical algorithm from two paragraphs above. Ok.
+
+[minimal period](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3380): Is computed like this: length - length_border. Ok.
+
+[rational exponent](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3412): Is computed like this: length / minimal_period. Ok.
+
+[integer exponent](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3581)
+ (called order): Is computed like this: length / primitive_length. Primitive length (where by primitive is meant the primitive root of the word) is computed like this:
+```
+        l = lu = self.length()
+        if l == 0:
+            return 0
+        p = self.prefix_function_table()
+        while l > 0:
+            l = p[l-1]
+            if lu % (lu - l) == 0:
+                return lu - l
+```
+I cannot come up with an example of a word, where we couldn't just use an IF instead of the WHILE, like so:
+```
+        l = self.length()
+        if len == 0:
+            return 0
+        per = self.minimal_period()
+        if l % per == 0:
+            return per
+        else:
+            return l
+```
+
+But it does not really matter, as the algorithm still takes linear time (due to the border calculation) and in practice the slowdown is probably negligible.
 
 ## languages
 
