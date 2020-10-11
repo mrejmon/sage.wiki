@@ -30,8 +30,8 @@ Minimal period can be computed with the length of the word minus the longest bor
 
 Linear time constant space algorithm for finding the minimal period [[Crochemere 1994 (pdf textbook)](http://www-igm.univ-mlv.fr/~mac/REC/text-algorithms.pdf#page=345)][[context on stack overflow](https://stackoverflow.com/a/53398311)].
 
-Sagemath: [border](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3387) - classical algorithm,
-[minimal period](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3429) - uses border, [rational exponent](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3630) - uses border, [integer exponent](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/words/finite_word.py#L3630) - TODO 
+Sagemath: [border](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3338) - classical algorithm,
+[minimal period](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3380) - uses border, [rational exponent](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3412) - uses border, [integer exponent](https://github.com/sagemath/sage/blob/dbd108c10b34ba528eb3a6121dc0762892b4ee02/src/sage/combinat/words/finite_word.py#L3581) - TODO 
 
 ## languages
 
