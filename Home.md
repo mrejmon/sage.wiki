@@ -115,7 +115,7 @@ Sagemath: Not implemented.
 
 A letter is *bounded* if when it is used as an axiom the language it generates is finite, otherwise it is *unbounded* or *growing*. The bounded subset of the alphabet is usually signified by a zero subscript.
 
-Sagemath: Implemented [here](https://github.com/sagemath/sage/blob/5ec24db1818244b36e6e97ba72d24e06a0db4ed0/src/sage/combinat/words/morphism.py#L3017). The implementation and its complexity seem non-trivial. There is a reference to [a chapter from a book](pdf/factor-complexity.pdf), but it is possible it only concerns itself with the theory behind bounded letters and not with the algorithm for deciding them (TODO).
+Sagemath: [[Here (& others)|Algorithms for growing letters]] (still TODO).
 
 Bounded letters were introduced in the article since infinite repetition made from only bounded letters are easy to find (or at least easier than the ones containing at least one unbounded letter).
 
@@ -139,7 +139,7 @@ As the D0L system is deterministic (only one rule for each letter), and the lett
 
 Word (or a letter) is *mortal*, if it can be derived into the empty word after an unspecified amount of morphing, otherwise it is *immortal*. All words are immortal if the morphism is non-erasing. 
 
-All in all, it seems easy to check that a bounded letter is bounded, that a mortal label is mortal, that a letter satisfying edge condition satisfies edge condition, but slightly non-trivial to check that an ubounded letter is unbounded etc, due to not knowing when to end the search (TODO).
+All in all, it seems easy to check that a bounded letter is bounded, that a mortal label is mortal, that a letter satisfying edge condition satisfies edge condition, but slightly non-trivial to check that an ubounded letter is unbounded etc, due to not knowing when to end the search (still TODO, but [[here|Algorithms for growing letters]]).
 
 Sagemath: Not implemented.
 
